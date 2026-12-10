@@ -1,5 +1,12 @@
 # Ghost Coin: Interactive Activity Tracking
 
+This project is an ongoing joint work of Dr. Elahe Javadi and Dr. Hamideh Talafian.
+
+- Dr. Elahe Javadi: GitHub [@elaheJ](https://github.com/elaheJ), [LinkedIn](https://www.linkedin.com/in/elahe-javadi-b2b110175/)
+- Dr. Hamideh Talafian: GitHub [@htm5848](https://github.com/htm5848), [LinkedIn](https://www.linkedin.com/in/hamideh-talafian-95769178/)
+
+If you want to learn more, connect with us on LinkedIn.
+
 Workshop materials for physics educators and education researchers.
 
 You will use Claude Code to add logging to Ghost Coin, a browser game about a quantum coin. Each card a player places becomes one row in your own Google Sheet. You do not need to know how to program.
