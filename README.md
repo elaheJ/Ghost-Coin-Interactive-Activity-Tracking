@@ -1,0 +1,70 @@
+# Ghost Coin: Interactive Activity Tracking
+
+Workshop materials for physics educators and education researchers.
+
+You will use Claude Code to add logging to Ghost Coin, a browser game about a quantum coin. Each card a player places becomes one row in your own Google Sheet. You do not need to know how to program.
+
+The session takes 60 minutes. You can also work through it alone with the lab manual.
+
+## Start here
+
+1. Read the lab manual: [Ghost_Coin_Sheets_Lab_Manual.pdf](Ghost_Coin_Sheets_Lab_Manual.pdf).
+2. Download [starter.zip](starter.zip). Unzip it. Put the `starter` folder on your Desktop.
+3. Follow Part 1 to Part 6 of the lab manual.
+
+## What you need
+
+- A laptop with macOS 13 or later, or Windows 10 version 1809 or later.
+- The Claude desktop app, signed in. Claude Code needs a paid Claude plan. The free plan does not include it.
+- A Google account that can create a Google Sheet.
+- A current browser. The files were tested in Chrome.
+
+## How it works
+
+| Part | File | What it does |
+| --- | --- | --- |
+| Game page | `ghost-coin-sheets.html` | Sends each card and each round result. |
+| Web app | `Code.gs` | Receives the events at one web address. |
+| Google Sheet | `events` tab | Stores one row for each event. |
+| Web host, later | GitHub Pages | Serves the page to your students. It stores no logs. |
+
+Claude Code writes the first two parts from one prompt. You create the Sheet and press Deploy.
+
+## What is in this repository
+
+| File | Use |
+| --- | --- |
+| [Ghost_Coin_Sheets_Lab_Manual.pdf](Ghost_Coin_Sheets_Lab_Manual.pdf) | The step-by-step handout. A Word copy is included. |
+| [Ghost_Coin_Sheets_Workshop.pdf](Ghost_Coin_Sheets_Workshop.pdf) | The 14 workshop slides. A PowerPoint copy with speaker notes is included. |
+| [starter/ghost-coin.html](starter/ghost-coin.html) | The public Ghost Coin game. It stays unchanged. |
+| [starter/CLAUDE.md](starter/CLAUDE.md) | Your standing rules for Claude: privacy rules and the data columns. |
+| [starter/PROMPT.md](starter/PROMPT.md) | The prompts, ready to copy. |
+| [starter.zip](starter.zip) | The `starter` folder as one download. |
+| [answer_key/](answer_key/) | A finished logging copy, its Apps Script, and 55 rows of made-up sample data. Use these if you get stuck. |
+
+## What the page records
+
+One row per event. The three event types are `session_start`, `card_played`, and `round_resolved`.
+
+The page does not ask for a name. Each page load gets a random session code. The full column list is on the last pages of the lab manual.
+
+## Before you use it with students
+
+- Tell students what the page records and who can see it.
+- The web app address sits inside the page. Someone who finds it can send made-up rows. Do not use the rows for grades.
+- Keep your Sheet private.
+- Talk to your IRB and your FERPA office before you collect data for a study.
+- Check your campus rules before you give real class data to an AI tool.
+- Try the page with one class section before you rely on it.
+
+Part 7 of the lab manual has the longer list. It also shows how to host your page on GitHub Pages, so one link collects a whole class.
+
+## Status
+
+The files were tested in Chrome against a stand-in for the Google Sheet. Work through the steps with made-up data before you use them in a class.
+
+## Credits and reuse
+
+Ghost Coin is a [SpookyQubits](https://spookyqubits.com/) game. Its source is at [spookyqubits/Ghosts_and_Gates](https://github.com/spookyqubits/Ghosts_and_Gates).
+
+No license has been chosen for these materials yet. Ask before you publish a copy of the game. Activities you write yourself are yours to publish.
