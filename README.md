@@ -2,15 +2,17 @@
 
 <table align="right">
   <tr>
-    <td align="center"><img src="images/elahe-javadi.png" width="110" alt="Dr. Elahe Javadi"><br><sub>Dr. Elahe Javadi</sub></td>
-    <td align="center"><img src="images/hamideh-talafian.png" width="110" alt="Dr. Hamideh Talafian"><br><sub>Dr. Hamideh Talafian</sub></td>
+    <td align="center"><img src="images/elahe-javadi.png" width="100" alt="Dr. Elahe Javadi"><br><sub>Dr. Elahe Javadi</sub></td>
+    <td align="center"><img src="images/hamideh-talafian.png" width="100" alt="Dr. Hamideh Talafian"><br><sub>Dr. Hamideh Talafian</sub></td>
+    <td align="center"><img src="images/azimi.png" width="100" alt="Dr. Seyedehkhadijeh Azimi Asmaroud"><br><sub>Dr. Seyedehkhadijeh<br>Azimi Asmaroud</sub></td>
   </tr>
 </table>
 
-This project is an ongoing joint work of Dr. Elahe Javadi and Dr. Hamideh Talafian.
+This project is an ongoing joint work of Dr. Elahe Javadi, Dr. Hamideh Talafian, and Dr. Seyedehkhadijeh Azimi Asmaroud. This GitHub repository is the joint work of Dr. Elahe Javadi and Dr. Hamideh Talafian.
 
 - Dr. Elahe Javadi: GitHub [@elaheJ](https://github.com/elaheJ), [LinkedIn](https://www.linkedin.com/in/elahe-javadi-b2b110175/)
 - Dr. Hamideh Talafian: GitHub [@htm5848](https://github.com/htm5848), [LinkedIn](https://www.linkedin.com/in/hamideh-talafian-95769178/)
+- Dr. Seyedehkhadijeh Azimi Asmaroud: [LinkedIn](https://www.linkedin.com/in/seyedehkhadijeh-azimi-asmaroud-481b90b9/)
 
 If you want to learn more, connect with us on LinkedIn.
 
