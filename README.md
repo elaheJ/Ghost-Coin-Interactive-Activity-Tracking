@@ -28,7 +28,7 @@ The session takes 60 minutes. You can also work through it alone with the lab ma
 | Google Sheet | `events` tab | Stores one row for each event. |
 | Web host, later | GitHub Pages | Serves the page to your students. It stores no logs. |
 
-Claude Code writes the first two parts from one prompt. You create the Sheet and press Deploy.
+Claude Code writes the first two parts from one prompt. It edits files only. It does not run or test anything. You create the Sheet, press Deploy, and test the page yourself.
 
 ## What is in this repository
 
@@ -37,6 +37,7 @@ Claude Code writes the first two parts from one prompt. You create the Sheet and
 | [Ghost_Coin_Sheets_Lab_Manual.pdf](Ghost_Coin_Sheets_Lab_Manual.pdf) | The step-by-step handout. A Word copy is included. |
 | [Ghost_Coin_Sheets_Workshop.pdf](Ghost_Coin_Sheets_Workshop.pdf) | The 14 workshop slides. A PowerPoint copy with speaker notes is included. |
 | [starter/ghost-coin.html](starter/ghost-coin.html) | The public Ghost Coin game. It stays unchanged. |
+| [starter/ghost-coin-sheets.html](starter/ghost-coin-sheets.html) | A copy of the game. Claude adds the logging to this copy. |
 | [starter/CLAUDE.md](starter/CLAUDE.md) | Your standing rules for Claude: privacy rules and the data columns. |
 | [starter/PROMPT.md](starter/PROMPT.md) | The prompts, ready to copy. |
 | [starter.zip](starter.zip) | The `starter` folder as one download. |
