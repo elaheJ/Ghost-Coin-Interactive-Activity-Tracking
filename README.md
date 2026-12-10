@@ -1,5 +1,12 @@
 # Ghost Coin: Interactive Activity Tracking
 
+<table align="right">
+  <tr>
+    <td align="center"><img src="images/elahe-javadi.png" width="110" alt="Dr. Elahe Javadi"><br><sub>Dr. Elahe Javadi</sub></td>
+    <td align="center"><img src="images/hamideh-talafian.png" width="110" alt="Dr. Hamideh Talafian"><br><sub>Dr. Hamideh Talafian</sub></td>
+  </tr>
+</table>
+
 This project is an ongoing joint work of Dr. Elahe Javadi and Dr. Hamideh Talafian.
 
 - Dr. Elahe Javadi: GitHub [@elaheJ](https://github.com/elaheJ), [LinkedIn](https://www.linkedin.com/in/elahe-javadi-b2b110175/)
@@ -16,7 +23,7 @@ The session takes 60 minutes. You can also work through it alone with the lab ma
 ## Start here
 
 1. Read the lab manual: [Ghost_Coin_Sheets_Lab_Manual.pdf](Ghost_Coin_Sheets_Lab_Manual.pdf).
-2. Download [starter.zip](starter.zip). Unzip it. Put the `starter` folder on your Desktop.
+2. Download [starter.zip](starter.zip). Unzip it. Put the `starter` folder in a location of your choice on your computer.
 3. Follow Part 1 to Part 6 of the lab manual.
 
 ## What you need
