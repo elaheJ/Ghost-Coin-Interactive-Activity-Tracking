@@ -53,7 +53,8 @@ your answer in the Sheet.
 ## Prompt 4: publish the page (after the workshop)
 
 Use this prompt when your page works and you want one web link for a class.
-Claude creates the GitHub repository for you. You sign in to GitHub once.
+Claude creates the GitHub repository for you. Its README credits SpookyQubits
+and links the Ghost Coin source. You sign in to GitHub once.
 
 ```text
 Publish ghost-coin-sheets.html with GitHub Pages. I want you to create the
@@ -68,10 +69,14 @@ command, tell me in plain words what it does.
 3. Use gh to create a new public repository in my GitHub account. Name it
    my-activity. Add a README file so the main branch exists. If the name
    is taken, ask me for another name.
-4. Upload ghost-coin-sheets.html to the repository. Upload no other file.
+4. Rewrite that README. It must credit SpookyQubits as the maker of
+   Ghost Coin. It must give this source:
+   https://github.com/spookyqubits/Ghosts_and_Gates
+   It must say that this copy adds activity logging.
+5. Upload ghost-coin-sheets.html to the repository. Upload no other file.
    Do not turn this folder into a git repository.
-5. Turn on GitHub Pages from the main branch.
-6. Give me the web link to the page. Tell me how long to wait before it
+6. Turn on GitHub Pages from the main branch.
+7. Give me the web link to the page. Tell me how long to wait before it
    works.
 Do not test the page. I will play one round from the link myself.
 ```

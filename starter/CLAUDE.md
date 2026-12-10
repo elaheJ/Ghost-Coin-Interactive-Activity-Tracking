@@ -28,7 +28,7 @@ I teach physics. I am not a programmer. Explain each step in plain words. Keep e
 - Do not test the game or the logging. Assume the game works. I test the page myself after I connect my Sheet.
 - Do not open a browser, start a server, or create test files.
 - Do not ask me to approve a test or a check.
-- A second exception: when I ask you to publish the page with GitHub Pages, you may run the commands that task needs. This includes a check that `gh` is installed and signed in. Upload the game page only. Do not upload `CLAUDE.md`, `Code.gs`, CSV files, or anything else.
+- A second exception: when I ask you to publish the page with GitHub Pages, you may run the commands that task needs. This includes a check that `gh` is installed and signed in. Upload the game page and a README file only. The README credits SpookyQubits as the maker of Ghost Coin and gives the source, `https://github.com/spookyqubits/Ghosts_and_Gates`. Do not upload `CLAUDE.md`, `Code.gs`, CSV files, or anything else.
 
 ## Data format
 
