@@ -41,7 +41,15 @@ Claude Code writes the first two parts from one prompt. It edits files only. It 
 | [starter/CLAUDE.md](starter/CLAUDE.md) | Your standing rules for Claude: privacy rules and the data columns. |
 | [starter/PROMPT.md](starter/PROMPT.md) | The prompts, ready to copy. |
 | [starter.zip](starter.zip) | The `starter` folder as one download. |
-| [answer_key/](answer_key/) | A finished logging copy, its Apps Script, and 55 rows of made-up sample data. Use these if you get stuck. |
+| [answer_key/](answer_key/) | A finished logging copy, its Apps Script, a version of the script with a report function, and 55 rows of made-up sample data. Use these if you get stuck. |
+
+## Optional prompts
+
+`starter/PROMPT.md` holds three prompts for after the workshop.
+
+- Prompt 4 asks Claude to create a GitHub repository and publish your page with GitHub Pages.
+- Prompt 5 asks Claude to write a dated report from a CSV file of your rows. Each run adds an entry.
+- Prompt 6 asks Claude to add a report tab that counts inside your Sheet. Your rows stay in the Sheet.
 
 ## What the page records
 

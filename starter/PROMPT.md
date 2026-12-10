@@ -39,8 +39,8 @@ Do not run or test anything. I will test it myself.
 Download the `events` tab as a CSV file first. Move the file into this folder.
 
 ```text
-Read the CSV file I just added to this folder. It holds synthetic test
-data from Ghost Coin.
+Read the CSV file I just added to this folder. You may list the files to
+find it. It holds synthetic test data from Ghost Coin.
 1. How many sessions and how many resolved rounds are there?
 2. For Level 2, list each round's three cards in order, the outcome, and
    the winner.
@@ -74,6 +74,53 @@ command, tell me in plain words what it does.
 6. Give me the web link to the page. Tell me how long to wait before it
    works.
 Do not test the page. I will play one round from the link myself.
+```
+
+## Optional prompts: a running report
+
+Use these after you have collected some rows. Both use the numbers listed
+under "Report format" in `CLAUDE.md`.
+
+### Prompt 5: a written report that grows
+
+Download the `events` tab as a CSV file first. Move the file into this folder.
+Run the prompt again whenever you download new data. Each run adds a dated entry.
+
+```text
+Read CLAUDE.md. Then read the CSV file of events in this folder. You may
+list the files to find it. Run no other commands. If there are several
+CSV files, ask me which one to use.
+
+Update my running report in a file named report.md.
+1. Create report.md if it does not exist.
+2. Add a new entry at the top with today's date. Keep all earlier entries.
+3. In the entry, give the numbers listed under "Report format" in
+   CLAUDE.md. Use small tables.
+4. Add two or three plain sentences on what changed since the last entry.
+5. End with one question I could ask the class about a pattern you see.
+For any count below 5, list the session_id and round behind it, so I can
+check it in the Sheet.
+```
+
+### Prompt 6: a live report inside your Sheet
+
+Claude adds a report function to `Code.gs`. You paste it into your Sheet once.
+After that, the menu item updates the report whenever you choose. Your data
+stays in the Sheet.
+
+```text
+Read CLAUDE.md. Add a report to my Google Sheet. Do not run commands.
+
+1. Edit Code.gs. Do not change doPost or doGet.
+2. Add a function named updateReport. It reads the events tab and writes
+   the numbers listed under "Report format" in CLAUDE.md to a tab named
+   report. Write plain numbers, not formulas.
+3. Each time it runs, it also adds one row to a tab named report_log. The
+   row holds the date and time, the rows, the sessions, the rounds
+   started, and the rounds resolved.
+4. Add a menu named Ghost Coin to the Sheet with one item, Update report.
+5. Give me numbered steps to paste the new Code.gs into my Sheet and run
+   the report once. Tell me whether I must deploy a new version.
 ```
 
 ## If no rows arrive
