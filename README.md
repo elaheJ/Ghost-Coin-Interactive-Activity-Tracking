@@ -50,7 +50,7 @@ In this repo we use the Ghost Coin interactive game. Ghost Coin is a [SpookyQubi
 | Google Sheet | `events` tab | Stores one row for each event. |
 | Web host, later | GitHub Pages | Serves the page to your students. It stores no logs. |
 
-Claude Code writes the first two parts from one prompt. It edits files only. It does not run or test anything. You create the Sheet, press Deploy, and test the page yourself.
+Claude Code writes the first two parts from one prompt. It edits files only. It does not run or test anything. You create the Sheet, run setup once, press Deploy, and test the page yourself.
 
 ## What is in this repository
 

@@ -1,14 +1,14 @@
 /**
  * Ghost Coin logger for Google Sheets.
  * Paste this file into Extensions > Apps Script in your Google Sheet.
- * Deploy it as a web app. Execute as: Me. Who has access: Anyone.
+ * Choose setup in the function menu and click Run, once.
+ * Then deploy it as a web app. Execute as: Me. Who has access: Anyone.
  *
  * The script only adds rows. It has no way to send rows back to a visitor.
- *
- * @OnlyCurrentDoc
  */
 
 const TAB = 'events';
+const SHEET_ID_KEY = 'SHEET_ID'; // setup saves this Sheet's ID under this name.
 const COLUMNS = [
   'received_at', 'session_id', 'class_code', 'seq', 'event_id', 'event_type',
   'level', 'round', 'turn', 'player', 'actor', 'card', 'outcome', 'winner',
@@ -29,6 +29,17 @@ const TIME_PATTERN = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d{1,3})?Z$/; // cl
 const MAX_EVENTS_PER_REQUEST = 50;
 const RECENT_ROWS_TO_CHECK = 5000;
 
+/**
+ * Run this once from the script editor before you deploy.
+ * A web app cannot use getActiveSpreadsheet(), so setup saves this Sheet's ID for it.
+ * It also creates the events tab.
+ */
+function setup() {
+  const book = SpreadsheetApp.getActiveSpreadsheet();
+  PropertiesService.getScriptProperties().setProperty(SHEET_ID_KEY, book.getId());
+  getSheet_();
+}
+
 /** Receives events from the game page. */
 function doPost(e) {
   try {
@@ -40,9 +51,14 @@ function doPost(e) {
   }
 }
 
-/** Open the web app URL in a browser to check that the script is live. */
+/** Open the web app URL in a browser to check that the script is live and can reach the Sheet. */
 function doGet() {
-  return reply_({ ok: true, message: 'Ghost Coin logger is running. It accepts game events only.' });
+  try {
+    openBook_();
+    return reply_({ ok: true, message: 'Ghost Coin logger is running. It can reach your Sheet. It accepts game events only.' });
+  } catch (err) {
+    return reply_({ ok: false, error: String(err) });
+  }
 }
 
 /** Optional check. Choose testRow in the editor and click Run. One row appears. */
@@ -82,8 +98,15 @@ function saveEvents_(events) {
   }
 }
 
+/** Opens the Sheet by the ID that setup saved. */
+function openBook_() {
+  const id = PropertiesService.getScriptProperties().getProperty(SHEET_ID_KEY);
+  if (!id) throw new Error('Setup has not run. In the script editor, choose setup in the function menu and click Run.');
+  return SpreadsheetApp.openById(id);
+}
+
 function getSheet_() {
-  const book = SpreadsheetApp.getActiveSpreadsheet();
+  const book = openBook_();
   let sheet = book.getSheetByName(TAB);
   if (!sheet) sheet = book.insertSheet(TAB);
   if (sheet.getLastRow() === 0) {

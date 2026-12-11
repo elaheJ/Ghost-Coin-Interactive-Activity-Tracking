@@ -82,11 +82,13 @@ Show one short line above the game. It says that game choices are recorded and t
 - Anyone can reach the web app URL. The Apps Script must save only rows that look like game events. Accept the listed words for the word columns and numbers for the number columns. Accept letters, digits, hyphens, and underscores for `session_id`, `event_id`, and `class_code`. Leave any other value blank. Do not add an apostrophe in front of text.
 - Use `LockService` in the Apps Script so two students cannot write at the same moment.
 - The script is bound to the Sheet. Write to a tab named `events`. Create the tab and the header row if they are missing.
-- Add a `doGet` function that returns a short "logger is running" message. I will open the web app URL in a browser to test it.
+- A web app cannot use `getActiveSpreadsheet()`. Add a function named `setup` that I run once from the script editor. It saves the Sheet's ID in Script Properties and creates the `events` tab. Everywhere else, open the Sheet with `SpreadsheetApp.openById` and the saved ID. Do not add `@OnlyCurrentDoc`.
+- Add a `doGet` function that opens the Sheet and returns a short "logger is running" message. If `setup` has not run, it says so. I will open the web app URL in a browser to test it.
 - Keep the web app URL in one constant near the top of the logging code, named `SHEET_URL`.
 
 ## Deployment facts to include in your steps
 
+- Before I deploy, I choose `setup` in the function menu of the script editor and click Run, once. Google asks me to authorize the script at that point. If Google shows check boxes, I check all of them.
 - Deploy as a web app. Set "Execute as" to Me. Set "Who has access" to Anyone.
 - Google may show a "Google hasn't verified this app" screen. Tell me it is my own script and how to continue.
 - After any change to `doPost` or `doGet` in `Code.gs`, I must deploy a new version. Remind me each time. Other changes need no new version.
