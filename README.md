@@ -1,4 +1,4 @@
-# Ghost Coin: Interactive Activity Tracking
+# Tracking Students'Use of Interactive Learning Activities
 
 <table align="right">
   <tr>
