@@ -22,6 +22,10 @@ You will use Claude Code to add logging to our Ghost Coin example, or any browse
 
 The session takes 60 minutes. You can also work through it alone with the lab manual.
 
+## Workflow for the workshop
+
+![The workshop workflow. Start: your activity, one HTML file. Step 1, you set up the folder. Step 2, Claude adds the logging with Prompt 1. Step 3, you deploy the script. Step 4, Claude connects the page with Prompt 2. Step 5, you test it. Step 6, after the workshop, Claude publishes the page on GitHub with Prompt 4. End: a hosted activity with one link for the whole class.](images/workflow.png)
+
 ## Start here
 
 1. Read the lab manual: [Ghost_Coin_Sheets_Lab_Manual.pdf](Ghost_Coin_Sheets_Lab_Manual.pdf).
