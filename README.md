@@ -18,7 +18,7 @@ If you want to learn more, connect with us on LinkedIn.
 
 Workshop materials for physics educators and education researchers.
 
-You will use Claude Code to add logging to Ghost Coin, a browser game about a quantum coin. Each card a player places becomes one row in your own Google Sheet. You do not need to know how to program.
+You will use Claude Code to add logging to our Ghost Coin example, or any browser game you have created. Each player action becomes one row in your own Google Sheet. You do not need to know how to program.
 
 The session takes 60 minutes. You can also work through it alone with the lab manual.
 
