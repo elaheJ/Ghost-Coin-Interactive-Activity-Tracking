@@ -28,7 +28,7 @@ The session takes 60 minutes. You can also work through it alone with the lab ma
 
 ## Start here
 
-1. Read the lab manual: [Ghost_Coin_Sheets_Lab_Manual.pdf](Ghost_Coin_Sheets_Lab_Manual.pdf).
+1. Open the [TL;DR lab manual](Ghost_Coin_Sheets_TLDR_Lab_Manual.pdf). It has only the steps for today, on three pages. The full lab manual has the details: [Ghost_Coin_Sheets_Lab_Manual.pdf](Ghost_Coin_Sheets_Lab_Manual.pdf).
 2. Download [starter.zip](starter.zip). Unzip it. Put the `starter` folder in a location of your choice on your computer.
 3. Follow Part 1 to Part 6 of the lab manual.
 
