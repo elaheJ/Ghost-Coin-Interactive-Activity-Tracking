@@ -26,6 +26,8 @@ The session takes 60 minutes. You can also work through it alone with the lab ma
 
 ![The workshop workflow. Start: your activity, one HTML file. Step 1, you set up the folder. Step 2, Claude adds the logging with Prompt 1. Step 3, you deploy the script. Step 4, Claude connects the page with Prompt 2. Step 5, you test it. Step 6, after the workshop, Claude publishes the page on GitHub with Prompt 4. End: a hosted activity with one link for the whole class.](images/workflow.png)
 
+In this repo we use the Ghost Coin interactive game. Ghost Coin is a [SpookyQubits](https://spookyqubits.com/) game. Its source is at [spookyqubits/Ghosts_and_Gates](https://github.com/spookyqubits/Ghosts_and_Gates).
+
 ## Start here
 
 1. Open the [TL;DR lab manual](Ghost_Coin_Sheets_TLDR_Lab_Manual.pdf). It has only the steps for today, on three pages. The full lab manual has the details: [Ghost_Coin_Sheets_Lab_Manual.pdf](Ghost_Coin_Sheets_Lab_Manual.pdf).
