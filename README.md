@@ -52,6 +52,18 @@ In this repo we use the Ghost Coin interactive game. Ghost Coin is a [SpookyQubi
 
 Claude Code writes the first two parts from one prompt. It edits files only. It does not run or test anything. You create the Sheet, run setup once, press Deploy, and test the page yourself.
 
+## Why Google Sheets and Apps Script
+
+We treat the Sheets logger as a minimum viable product. It is the smallest tool that records what students do in the game. Running it needs only a free Google account. Google hosts the script, and a Google Sheet holds the data. Instructors do not rent a server or maintain a database. Claude Code writes the script from a plain-language prompt. The instructor then pastes it, runs setup once, and deploys it. The table compares this setup with a regular web app such as PHP. The approach has limits. Google allows 30 simultaneous runs of the script. The permission screen asks for access to all of the owner's Sheets. A larger study may need a regular web app.
+
+| | Regular web app (such as PHP) | Apps Script web app |
+| --- | --- | --- |
+| Server | You rent a server and keep it updated. | Google runs the server at no cost. |
+| Data store | A database, such as MySQL. | A Google Sheet. |
+| Finding the data | A config file holds the database address, user name, and password. | Setup saves the Sheet's ID. Google checks your permission instead of a password. |
+| Access control | A database user can be limited to one database. | The permission covers all your Sheets. The code opens only the saved Sheet. |
+| Updates | Upload the new file. It takes effect at once. | Deploy a new version. The URL runs the old version until you do. |
+
 ## What is in this repository
 
 | File | Use |
