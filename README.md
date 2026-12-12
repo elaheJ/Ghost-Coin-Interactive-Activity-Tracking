@@ -54,7 +54,7 @@ Claude Code writes the first two parts from one prompt. It edits files only. It 
 
 ## Why Google Sheets and Apps Script
 
-We treat the Sheets logger as a minimum viable product. It is the smallest tool that records what students do in the game. Running it needs only a free Google account. Google hosts the script, and a Google Sheet holds the data. Instructors do not rent a server or maintain a database. Claude Code writes the script from a plain-language prompt. The instructor then pastes it, runs setup once, and deploys it. The table compares this setup with a regular web app such as PHP. The approach has limits. Google allows 30 simultaneous runs of the script. The permission screen asks for access to all of the owner's Sheets. A larger study may need a regular web app.
+We treat the Sheets logger as a minimum viable product (MVP). It is the smallest tool that records what students do in the game. Running it needs only a free Google account. Google hosts the script, and a Google Sheet holds the data. Instructors do not rent a server or maintain a database. Claude Code writes the script from a plain-language prompt. The instructor then pastes it, runs setup once, and deploys it. The table compares this setup with a regular web app such as PHP. The approach has limits. Google allows 30 simultaneous runs of the script. The permission screen asks for access to all of the owner's Sheets. A larger study may need a regular web app.
 
 | | Regular web app (such as PHP) | Apps Script web app |
 | --- | --- | --- |
